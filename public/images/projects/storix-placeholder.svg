@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#FAF7F0"/>
+  <rect x="28" y="28" width="744" height="444" rx="14" fill="#FFFDFA" stroke="#E5DACA" stroke-width="2"/>
+  <rect x="64" y="64" width="80" height="28" rx="14" fill="#FAF7F0" stroke="#E5DACA"/>
+  <text x="104" y="83" text-anchor="middle" fill="#B38A45" font-family="system-ui, sans-serif" font-size="12" font-weight="600">2026</text>
+  <text x="64" y="156" fill="#181818" font-family="Georgia, serif" font-size="44" font-weight="700">Storix</text>
+  <text x="64" y="196" fill="#B38A45" font-family="system-ui, sans-serif" font-size="18" font-weight="500">Full-Stack E-Commerce Platform</text>
+  <rect x="64" y="246" width="210" height="110" rx="10" fill="#FAF7F0" stroke="#E5DACA"/>
+  <rect x="294" y="246" width="210" height="110" rx="10" fill="#FAF7F0" stroke="#E5DACA"/>
+  <rect x="524" y="246" width="210" height="110" rx="10" fill="#FAF7F0" stroke="#E5DACA"/>
+  <text x="86" y="294" fill="#181818" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Catalog &amp; Cart</text>
+  <text x="86" y="320" fill="#756E65" font-family="system-ui, sans-serif" font-size="13">React + TanStack Query</text>
+  <text x="316" y="294" fill="#181818" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Auth &amp; Orders</text>
+  <text x="316" y="320" fill="#756E65" font-family="system-ui, sans-serif" font-size="13">Clerk + Drizzle ORM</text>
+  <text x="546" y="294" fill="#181818" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Online Checkout</text>
+  <text x="546" y="320" fill="#756E65" font-family="system-ui, sans-serif" font-size="13">PayHere + PostgreSQL</text>
+  <text x="64" y="430" fill="#756E65" font-family="system-ui, sans-serif" font-size="13">PROJECT PREVIEW PLACEHOLDER — REPLACE WITH SCREENSHOT</text>
+</svg>
